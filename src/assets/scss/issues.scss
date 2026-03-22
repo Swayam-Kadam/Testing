@@ -1,0 +1,113 @@
+.issues-container {
+  .header-title {
+    margin-bottom: 1.5rem;
+    h3 {
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 30px;
+    }
+  }
+  .issue-header {
+    display: flex;
+    justify-content: end;
+    .common-date-picker {
+      margin-right: 10px;
+    }
+    & .MuiAutocomplete-root {
+      margin-right: 10px;
+      & .MuiFormControl-root {
+        label {
+          top: -5px;
+        }
+        & .MuiInputBase-root {
+          height: 45px;
+        }
+      }
+    }
+    @media (max-width: 1184px) {
+      display: grid;
+      justify-content: start;
+      gap: 18px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media (max-width: 768px) {
+      grid-template-columns: repeat(1, 1fr);
+      & .MuiAutocomplete-root {
+        width: 405px;
+      }
+      .create-isssue-btn {
+        width: 405px;
+        display: flex;
+        justify-content: center;
+      }
+    }
+    @media (max-width: 438px) {
+      & .MuiAutocomplete-root {
+        width: 100%;
+      }
+      .create-isssue-btn {
+        width: 100%;
+      }
+      .common-date-picker {
+        margin-right: 0px;
+        & .MuiStack-root {
+          display: grid;
+          grid-template-columns: repeat(1, 1fr);
+          gap: 18px;
+          & .MuiFormControl-root {
+            width: 100%;
+            margin-left: 0px;
+          }
+          & .MuiTypography-root {
+            display: none;
+            opacity: 0;
+          }
+        }
+      }
+    }
+  }
+  .create-isssue-btn {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    height: 45px;
+  }
+}
+.create-issue-form {
+}
+
+.issues-table-container {
+  .loader.show {
+    height: 80vh;
+    position: relative;
+  }
+}
+
+// View Deleted Issue
+.view-deleted-issue {
+  label {
+    font-weight: 600;
+    font-size: 17px;
+  }
+  p {
+    font-size: 17px;
+  }
+}
+
+//Chart
+.issues-root-status-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  @media (max-width: 768px) {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .common-chart {
+    width: 50%;
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+  }
+}

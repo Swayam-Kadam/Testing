@@ -1,0 +1,85 @@
+.account-pages {
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 2rem;
+
+  .four-backdrop {
+    position: relative;
+    text-align: center;
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .position-absolute {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    // Wires
+    img[alt="Left Wire"] {
+      left: 6%;
+      top: 68%;
+      transform: translateY(-50%);
+    }
+
+    img[alt="Right Wire"] {
+      right: 6%;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+
+  .text-center {
+    margin-top: 2rem;
+    width: 100%;
+    text-align: center;
+
+    .common-btn {
+      background-color: #556ee6;
+      color: #fff;
+      border: none;
+      border-radius: 0.375rem;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 250px;
+
+      &:hover {
+        background-color: #4458c7;
+        transform: translateY(-2px);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .account-pages {
+    padding: 1rem;
+
+    .four-backdrop img[alt="Left Wire"],
+    .four-backdrop img[alt="Right Wire"] {
+      display: none;
+    }
+
+    .text-center {
+      .common-btn {
+        width: 100%;
+      }
+    }
+  }
+}

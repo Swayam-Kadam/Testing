@@ -1,0 +1,147 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.header_block {
+  background-color: var(--background-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 21px 10px 33px 10px;
+  transition: background-color 0.3s ease;
+
+  .header_content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .header_logo {
+    a {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--primary-color);
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: var(--primary-hover);
+      }
+    }
+  }
+
+  .user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+    span {
+      font-size: 16px;
+    }
+    .company_logo {
+      border-left: 3px solid #f1f1f1;
+      border-right: 3px solid #f1f1f1;
+    }
+    .connect-to-acc {
+      width: 150px;
+      height: 42px;
+      padding: 0px;
+      &:focus-visible {
+        outline: none;
+        border: none;
+      }
+    }
+  }
+  .loggedAccount {
+    .accountSettings:active {
+      // background-color: #459ade !important;
+      background-color: var(--primary-color);
+    }
+    .accountSettings {
+      &:hover {
+        text-decoration: none;
+      }
+    }
+    span {
+      color: black;
+    }
+    img {
+      border: 1px solid #1595dd;
+    }
+    .custom-dropdown-toggle {
+      display: flex;
+      align-items: center;
+      position: relative;
+      padding: 5px 20px;
+      margin: auto;
+      cursor: pointer;
+    }
+    .dropdown-menu {
+      min-width: 150px;
+      transform: translate(10px, 45px) !important;
+      padding: 10px !important;
+      a {
+        padding: 5px 10px;
+        border-radius: 5px;
+      }
+    }
+  }
+}
+
+// Fade-in animation for dropdown
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+//Autodesk Pop-up
+.autodesk-card {
+  width: 100%;
+  padding: 2rem;
+  background: #2c2f33;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .autodesk-logo {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .autodesk-text {
+      font-weight: bold;
+      font-size: 1.8rem;
+      margin: 0;
+    }
+  }
+  .connect-text {
+    font-size: 1.3rem;
+    color: #fff;
+  }
+  .connect-btn {
+    background: var(--primary-color);
+    color: white;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-top: 21px !important;
+    &:hover {
+      transform: translateY(5px);
+    }
+  }
+}

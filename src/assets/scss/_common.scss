@@ -1,0 +1,193 @@
+.flex{
+  display: flex;
+  justify-content: center;
+  gap:10px;
+   @media (max-width: 397px) {
+    display: grid;
+    place-items: center;
+  }
+}
+.loader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(#fff, 0.5);
+  z-index: 999999999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader.show {
+  display: flex;
+  position: fixed;
+}
+.common-input-field {
+  padding-left: 37px;
+  padding-right: 20px;
+  &:focus {
+    box-shadow: none;
+    outline: none;
+    border: 1px solid var(--primary-color);
+  }
+}
+.search-icon {
+  position: absolute;
+  left: 30px;
+  top: 34px;
+}
+
+// Required red text
+.requiredText {
+  color: rgba(220, 53, 69, 1) !important;
+}
+
+//Common Input Field
+.commonInputField {
+  line-height: 35px;
+  &:focus {
+    box-shadow: none;
+    outline: none;
+    border: 1px solid var(--primary-color);
+  }
+  &::placeholder {
+    font-size: 16px;
+  }
+}
+.commonTextareaField {
+  &:focus {
+    box-shadow: none;
+    outline: none;
+    border: 1px solid var(--primary-color);
+  }
+  &::placeholder {
+    font-size: 16px;
+  }
+}
+
+.common-btn {
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.active-region {
+  background-color: rgb(6, 150, 215);
+  span {
+    color: #fff !important;
+  }
+}
+
+// Table Design
+.MuiDataGrid-footerContainer {
+  border-top: none !important;
+  background-color: var(--primary-color) !important;
+}
+.MuiDataGrid-columnHeaders {
+  background-color: var(--primary-color) !important;
+  border-top: none !important;
+  & .MuiSvgIcon-root {
+    color: #fff;
+  }
+}
+
+.MuiDataGrid-root {
+  --DataGrid-t-header-background-base: var(--primary-color) !important;
+  border-radius: 0px !important;
+}
+.MuiTablePagination-root {
+  & .MuiToolbar-root {
+    color: #fff;
+    & .MuiSvgIcon-root {
+      color: #fff !important;
+    }
+  }
+}
+@media (max-width: 599px) {
+  .MuiTablePagination-selectLabel {
+    display: block !important;
+  }
+  .MuiTablePagination-input {
+    display: flex !important;
+  }
+}
+
+//Date Picker Design
+.common-date-picker {
+  & .MuiStack-root {
+    padding-top: 0px;
+    overflow: hidden;
+    & .MuiFormControl-root {
+      label {
+        top: -5px;
+      }
+      .MuiInputLabel-shrink {
+        top: 5px !important;
+      }
+      & .MuiPickersInputBase-root {
+        height: 45px;
+      }
+    }
+  }
+}
+
+//Hide license key
+.MuiDateRangeCalendar-root > div:first-child {
+  /* your styles here */
+  display: none !important;
+}
+
+.gr-close-icon {
+  cursor: pointer;
+}
+
+//Premium Data-Table
+.MuiDataGrid-columnHeaderTitle {
+  color: #fff !important;
+}
+
+//Common Chart
+.common-chart {
+  margin-bottom: 15px;
+  .chart-data {
+    border: 0.8px solid;
+    border-color: #e0e0e0;
+    h3 {
+      background-color: var(--primary-color);
+      border-bottom: 0.8px solid;
+      border-color: var(--primary-color);
+      padding: 16px;
+      margin: 0;
+      font-family: Source Sans Pro, sans-serif;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.235;
+      font-weight: 600;
+      color: #fff;
+    }
+  }
+}
+
+// Common Chart
+.apexcharts-canvas {
+  @media (max-width: 430px) {
+    height: 420px !important;
+  }
+}
+.apexcharts-legend {
+  @media (max-width: 430px) {
+    max-height: 100px !important;
+    overflow-y: scroll !important;
+  }
+}
+.escalation-form {
+  .react-select__menu {
+    z-index: 7 !important;
+  }
+}

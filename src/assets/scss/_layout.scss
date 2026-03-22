@@ -1,0 +1,163 @@
+.app_layout {
+  // display: flex;
+
+  .sidebar_block {
+    width: 250px;
+    transition: width 0.3s ease;
+  }
+
+  .sidebar_block.closed {
+    width: 80px;
+  }
+
+  .main_wrapper {
+    flex: 1;
+    transition: margin-left 0.3s ease;
+  }
+
+  &.sidebar-open .main_wrapper {
+    margin-left: 250px;
+  }
+
+  &.sidebar-closed .main_wrapper {
+    margin-left: 80px;
+  }
+
+  .main_content {
+    padding: 1rem;
+  }
+
+  .sidebar_title {
+    font-size: 1.5rem;
+    // padding: 1rem;
+    font-weight: bold;
+    color: var(--text-color);
+  }
+
+  .sidebar_toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    .dropdown {
+      display: flex;
+      .dropdown-menu {
+        min-width: 360px;
+        line-height: 16px;
+        color: rgb(60, 60, 60);
+        background-color: rgb(255, 255, 255);
+        border-radius: 4px;
+        box-shadow: rgba(12, 44, 84, 0.15) 0px 4px 14px,
+          rgba(12, 44, 84, 0.25) 0px 0px 2px;
+        margin-top: 9px !important;
+        .search {
+          padding: 16px;
+        }
+
+        .main-button-container {
+          position: relative;
+          display: flex;
+          border-bottom: 1px solid rgb(220, 220, 220);
+          .button-container {
+            display: flex;
+            flex: 1 1 0%;
+            button {
+              position: relative;
+              display: flex;
+              -webkit-box-pack: center;
+              justify-content: center;
+              -webkit-box-align: center;
+              align-items: center;
+              margin: 0px 12px;
+              text-decoration: none;
+              min-width: 48px;
+              background: none;
+              outline: none;
+              border: none;
+              cursor: pointer;
+              padding: 0px 4px 6px;
+              color: rgb(60, 60, 60);
+              font-family: "Artifakt Element", sans-serif;
+              font-weight: 700;
+              font-size: 14px;
+              line-height: 20px;
+              flex: 1 1 0%;
+              margin-left: 0px;
+            }
+            .active-tab {
+              border-bottom: 1px solid rgb(6, 150, 215);
+              border-bottom-width: 3px;
+            }
+          }
+        }
+        .tab-container {
+          height: 250px;
+          text-align: center;
+          .tab-content {
+            margin-top: 15px;
+            font-weight: bold;
+            .active-account {
+              background-color: rgb(6, 150, 215);
+              color: #fff;
+              svg {
+                color: #fff !important;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.headers-filters {
+  display: flex;
+  gap: 10px;
+  & .MuiAutocomplete-root {
+    width: 180px;
+    & .MuiFormControl-root {
+      label {
+        top: -5px;
+      }
+      & .MuiInputBase-root {
+        height: 45px;
+      }
+    }
+  }
+  .acc-status {
+    width: fit-content;
+    background-color: transparent;
+    color: var(--primary-color);
+    // &:hover {
+    //   color: var(--primary-hover);
+    //   border: 1px solid var(--primary-hover);
+    // }
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 14px;
+    transition: background-color 0.3s, color 0.3s;
+    cursor: auto !important;
+    height: 45px;
+    &:focus {
+      outline: none;
+    }
+  }
+  @media (max-width: 1199px) {
+    display: none;
+    opacity: 0;
+  }
+}
+.mobile-header-filters {
+  display: none;
+  opacity: 0;
+  @media (max-width: 1199px) {
+    display: block;
+    opacity: 1;
+  }
+  .dropdown-menu {
+    li {
+      & .MuiAutocomplete-root {
+        width: 100%;
+      }
+    }
+  }
+}
